@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+</head>
+<body>
+
+<script>
+let d = new Date();
+document.write("\n<h1>The time now is " + d + "</h1>");
+</script>
+
+    <h2>Login Page</h2>
+
+    <form>
+
+        <label for="username">Username:</label><br>
+        <input type="text" id="username" name="username"><br><br>
+
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" name="password"><br><br>
+
+        <input type="submit" value="Login">
+
+    </form>
+
+<script>
+// to allow user to choose OK or CANCEL
+const response = confirm("Click OK if you want to login :P \n Just ignore the CANCEL button");
+
+console.log(response); 
+
+if (response) {
+  document.write("\nNow you can try login :)");
+} else {
+  document.write("\nYou don't want to login? :(");
+  document.getElementById("username").disabled = true;
+}
+</script>
+
+</body>
+</html>

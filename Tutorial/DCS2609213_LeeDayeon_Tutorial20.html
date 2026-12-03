@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Tutorial 21</title>
+
+<script>
+function showMessage() {
+alert("Banking alerts are notifications about transactional activities of their bank accounts.\n Customers will receive SMS when there are transactions performed through their bank accounts.");
+document.getElementById("username").disabled = false;
+}
+</script>
+</head>
+
+<body onload="showMessage()">
+<h1>Welcome to Online Banking</h1>
+
+<form>
+<label for="username">Username:</label>
+<input type="text" id="username" disabled>
+</form>
+</body>
+</html>

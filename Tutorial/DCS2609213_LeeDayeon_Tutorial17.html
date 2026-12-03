@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>JavaScript</title>
+
+<link rel=icon href=1bcat2.png type=image/png>
+<meta name=viewport content=width=device-width, initial-scale=1.0>
+
+</head>
+
+<body>
+
+<p align=center>My First Web Table</p>
+
+<table align=center border=1 cellpadding=20>
+<tr>
+<th> header one </th>
+<th> header two </th>
+<th> header three </th>
+<th> header four </th>
+</tr>
+
+<tr>
+<td id = "popevent1"> data row1-col1</td>
+<td id = "popevent2"> data row1-col2</td>
+<td id = "popevent3"> data row1-col3</td>
+<td id = "popevent4"> data row1-col4</td>
+</tr>
+
+<tr>
+<td> data row2-col1</td>
+<td> data row2-col2</td>
+<td> data row2-col3</td>
+<td> data row2-col4</td>
+</tr>
+</table>
+
+
+<script>
+document.getElementById("popevent1").onclick = function() {
+  showmessage()
+  };
+
+document.getElementById("popevent2").onmouseover = function() {
+  showmessage()
+  };
+
+document.getElementById("popevent3").ondblclick = function() {
+  showmessage()
+  };
+
+document.getElementById("popevent4").onclick = function() {
+  changecolor()
+  };
+
+function showmessage(){
+alert("This is the message event!");
+}
+
+  function changecolor()    {
+    document.getElementById("popevent4").style.backgroundColor = "#B0E0E6";
+   };
+</script>
+
+</body>
+</html>
+
+
+
+

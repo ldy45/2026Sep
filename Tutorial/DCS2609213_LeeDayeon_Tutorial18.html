@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html><head><title>Tutorial Lesson 18</title>
+<link rel="icon" href="1bcat2.png" type="image/png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+function Form() {
+  var marks1 = Number(document.getElementById("marks1").value);
+  var marks2 = Number(document.getElementById("marks2").value);
+
+  var total = marks1 + marks2;
+  document.getElementById("total").textContent = total;
+
+  var result = document.getElementById("result");
+
+  if (total >= 50) {
+    result.innerHTML = "PASS";
+    result.style.color = "green";
+  }
+  else {
+    result.innerHTML = "FAIL";
+    result.style.color = "red";
+  }
+}
+</script>
+
+</head>
+
+<body>
+<h1>Results Calculator</h1>
+<p><b>Enter your marks for each type</b></p>
+
+<form name="L18Quiz">
+
+<table border="1" width="60%" bordercolor=black>
+<tr>
+<td width="30%">Type</td>
+<td width="10%">Weight</td>
+<td width="20%">Marks</td>
+</tr>
+<tr>
+<td>Assignment 1</td>
+<td>50%</td>
+<td><input type="number" name="Marks1" id="marks1"></td>
+</tr>
+<tr>
+<td>Assignment 2</td>
+<td>50%</td>
+<td><input type="number" name="Marks2" id="marks2"></td>
+</tr>
+<tr>
+<td colspan="2" align="center">Total Marks</td>
+<td id="total"></td>
+</tr>
+<tr>
+<td colspan="2" align="center">Pass/Fail</td>
+<td id="result"></td>
+</tr>
+</table>
+
+<br>
+
+<input type="button" value="Calculate" onclick="Form()">
+
+</form></body></html>

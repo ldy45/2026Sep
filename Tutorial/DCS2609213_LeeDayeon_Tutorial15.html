@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Form=Text Input</title>
+<link rel="icon" href="1bcat2.png" type="image/png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+body{
+margin-top: 50;
+}
+
+.header{
+background-color: orange;
+color: white;
+font-family: Comic Sans MS;
+font-size:200%;
+width:60%;
+height:80%;
+}
+
+.content{
+background-color: white;
+color:#696969;
+font-family:verdana;
+width:60%;
+height:40%;
+}
+
+.title{
+font-size:160%;
+}
+
+table{
+width: 100%;
+table-layout: fixed;
+cell-spacing:5px;
+}
+
+</style></head>
+
+<body>
+<center>
+<form>
+<div class="header">
+WUFOO
+</div>
+
+<div class="title">
+<br> Buy a T-Shirt!</br>
+</div>
+
+<div class="content">
+<hr>
+<br>
+<table>
+
+<tr>
+<td>Which one do you want?</td>
+<td><input type=text name=want></td>
+</tr>
+
+<tr>
+<td>Size</td>
+<td><select>
+<option value="0">Choose Your Size</option>
+<option value="XL">XL</option>
+<option value="L">L</option>
+<option value="M">M</option>
+<option value="S">S</option>
+</select>
+</td>
+</tr>
+
+<tr>
+<td>Color</td>
+<td><select>
+<option value="0">Choose Your Color</option>
+<option value="Pink">Pink</option>
+<option value="Black">Black</option>
+<option value="Blue">Blue</option>
+<option value="White">White</option>
+</select>
+ </td>
+</tr>
+</table>
+
+<hr>
+
+<table>
+<tr>
+<td>Name</td>
+<td>First <br><input type=text name=Fname></td>
+<td>Last <br><input type=text name=Lname></td>
+</tr>
+<tr>
+<td>Email:</td>
+<td colspan=2><textarea rows=1 cols=65 name=email></textarea></td>
+</tr>
+</table>
+<br>
+<input type=submit value=Submit>
+<input type=reset value=Reset></td>
+<br>
+</div>
+</form>
+</center></body></html>

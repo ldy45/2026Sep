@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html><head><title>Quiz Lesson 16</title>
+<link rel=icon href="1bcat2.png" type=image/jpg>
+<meta name=viewport content=width=device-width, initial-scale=1.0>
+
+
+<script>
+function validateForm() {
+let x = document.L16Quiz.stdtID.value;
+if (x == "") {
+alert("Please provide your Student ID!");
+return false;
+}
+let y = document.L16Quiz.stdtName.value;
+if (y == "") {
+alert("Please provide your Name!");
+return false;
+}
+let z = document.L16Quiz.stdtEmail.value;
+if (z == "") {
+alert("Please provide your Emial!");
+return false;
+}
+let k = document.L16Quiz.stdtIC.value;
+if (k == "") {
+alert("Please provide your IC!");
+return false;
+}
+
+let s = document.L16Quiz.LOC.value;
+if (s == "0") {
+alert("Please choose your Course!");
+return false;
+}
+let d = document.L16Quiz.dob.value;
+if (d == "") {
+alert("Please provide your Date of Birth!");
+return false;
+}
+
+if ( ( L16Quiz.Q1[0].checked == false) && ( L16Quiz.Q1[1].checked == false))
+{
+alert ("Please choose the Answer for Q1: Yes or No") ;
+return false;
+}
+
+if ( ( L16Quiz.Q2[0].checked == false) && ( L16Quiz.Q2[1].checked == false))
+{
+alert ("Please choose the Answer for Q2: Yes or No") ;
+return false;
+}
+if ( ( L16Quiz.Q3[0].checked == false) && (L16Quiz.Q3[1].checked == false) && (L16Quiz.Q3[2].checked == false) && (L16Quiz.Q3[3].checked == false))
+{
+alert ("No Check Box is checked") ;
+return false;
+}
+
+let c = document.L16Quiz.wish.value;
+if (c == "") {
+alert("Please provide your Wish items&Suggestions");
+return false;
+}
+}
+
+</script>
+
+
+
+
+</head>
+
+
+<body topmargin=50>
+<h3 align=center>DCS3003 Website Design Course Survey</h3>
+
+<form name=L16Quiz onsubmit="return validateForm()">
+
+<table border="2px" frame="box" rules="none" width=80% align=center style="padding: 10px; border-collapse: separate;">
+<tr>
+<td colspan=4><font color="blue"><b><u>Personal detail</u></b></font><br></td>
+
+<tr>
+<td width=20%><b>Student ID</b></td>
+<td width=30%>: <input type=text name=stdtID></td>
+<td width=20%><b>Student Name</b></td>
+<td width=30%>: <input type=text name=stdtName></td>
+</tr>
+
+<tr>
+<td width=20%><b>Email address</b></td>
+<td width=30%>: <input type=text name=stdtEmail></td>
+<td width=20%><b>IC No.</b></td>
+<td width=30%>: <input type=text name=stdtIC></td>
+</tr>
+
+<tr>
+<td width=20%><b>Course</b></td>
+<td width=30%>
+: <select name=LOC>
+<option value="0">- List of Courses -</option>
+<option value="DCS">Diploma In Computer Science</option>
+<option value="DIB">Diploma In Bussiness</option>
+<option value="DAS">Diploma In Airline Services</option>
+</select></td>
+<td width=20%><b>D.O.B</b></td>
+<td width=30%>: <input type=date name=dob></td>
+</tr>
+</table>
+<br>
+
+<table border="1" frame="box" rules="none" width=80% align=center style="padding: 10px; border-collapse: separate;">
+<tr>
+<td colspan=2>
+<font color=blue><b><u>Questions</u></b></font><br>
+<font color=red><b>Please answer all questions</b></font>
+</tr>
+
+<tr>
+<td width=70%>
+1) Have you grasped the content of the Website Design so for?
+</td>
+<td width=30%>
+<input type = radio name = Q1 value = Yes> Yes <br>
+<input type = radio name = Q1 value = No> No <br> <br>
+</td>
+</tr>
+
+<tr>
+<td width=70%>
+2) Can you now create a simple but interactive websites?
+</td>
+<td width=30%>
+<input type = radio name = Q2 value = Yes> Yes <br>
+<input type = radio name = Q2 value = No> No <br> <br>
+</td>
+</tr>
+
+<tr>
+<td width=70%>
+3) What have you learned so far?
+</td>
+<td width=30%>
+<input type=checkbox name=Q3 value=Kno>Knowledge <br>
+<input type=checkbox name=Q3 value=Pra>Practical Skills <br>
+<input type=checkbox name=Q3 value=Pro>Problem Solving <br>
+<input type=checkbox name=Q3 value=Sel>Self-Exploration Skils <br> <br>
+</td>
+</tr>
+
+<tr>
+<td colspan=2>
+4) Wish items / suggestions <font color=red>*</font>
+</tr>
+
+<tr>
+<td colspan=2>
+<textarea rows=4 style="width: 100%;" name=wish></textarea>
+</tr>
+</table>
+
+<br><br>
+
+<table align=center>
+<tr>
+<td align=center>
+<input type=reset value=Reset>          
+<input type=submit value=Submit>    
+</td></tr></table>
+</form>
+</body></html>
+
+
