@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head><title>Exercise 19</title>
+<link rel=icon href="1bcat2.png" type=image/jpg>
+<meta name=viewport content=width=device-width, initial-scale=1.0>
+
+<script>
+function Func1() {
+if (document.getElementById("Sub").value == "DCS") {
+Course.innerHTML = 
+`<option value="0">Choose Your Course</option>
+<option value="DCS0001">DCS0001</option>
+<option value="DCS0002">DCS0002</option>
+<option value="DCS0003">DCS0003</option>`;
+}
+else if (document.getElementById("Sub").value == "DIB") {
+Course.innerHTML = 
+`<option value="0">Choose Your Course</option>
+<option value="DIB0001">DIB0001</option>
+<option value="DIB0002">DIB0002</option>
+<option value="DIB0003">DIB0003</option>`;
+}
+
+else if (document.getElementById("Sub").value == "DAS") {
+Course.innerHTML = 
+`<option value="0">Choose Your Course</option>
+<option value="DAS0001">DAS0001</option>
+<option value="DAS0002">DAS0002</option>
+<option value="DAS0003">DAS0003</option>`;
+}
+}
+</script>
+
+</head>
+<body>
+<form>
+
+Subject:
+<select id=Sub onChange="Func1()">
+<option value="0">Choose Your Subject</option>
+<option value="DCS">DCS</option>
+<option value="DIB">DIB</option>
+<option value="DAS">DAS</option>
+</select>
+
+
+Course:
+<select id="Course">
+<option value="0">Choose Your Course</option>
+</select>
+
+</form>
+</body>
+</html>
