@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html><head><title>JavaScript12</title>
+<link rel="icon" href="1bcat2.png" type="image/png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+function checknumber(){
+  var minnumber = Number(document.getElementById("minnumber").value);
+  var maxnumber = Number(document.getElementById("maxnumber").value);
+
+  for (var i = minnumber; i <= maxnumber; i++) {
+    document.write("Using i++: ");
+    document.write(i + "<br>");
+  }
+
+  document.write("<br><br>");
+
+  for (var i = maxnumber; i >= minnumber; i--) {
+    document.write("Using i--: ");
+    document.write(i + "<br>");
+  }
+}
+</script>
+</head>
+
+<body>
+<h1>JavaScript - Loops</h1>
+<form name="myjava" onsubmit="checknumber(); return false;">
+Insert a min number :
+<input type="number" name="minnumber" id="minnumber">
+<br><br>
+Insert a max number:
+<input type="number" name="maxnumber" id="maxnumber">
+<br><br>
+<input type="submit" name="submit">
+</form>
+</body></html>
